@@ -1,4 +1,5 @@
 <h1 align="center">Hi 👋, I'm Soumaya</h1>
+<img src="https://readme-typing-svg.herokuapp.com?duration=2000&color=2eb82e&center=true&vCenter=true&lines=HR+Data+Analyst">
 <h3 align="center">An HR professional transitioning into the world of Data Analytics & People Analytics</h3>
 
 - 🔭 I’m currently working on **HR Analytics & Data Visualization Projects**
